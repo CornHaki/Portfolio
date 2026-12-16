@@ -4,7 +4,8 @@ import {
   ExternalLink, Download, Menu, X, Clock, 
   Terminal, Sparkles, ArrowRight, Briefcase, 
   GraduationCap, Cloud, Award, Database, Wrench, Layout,
-  ChevronRight, Quote, Layers, Server, Code
+  ChevronRight, Quote, Layers, Server, Code,
+  BrainCircuit, Bot
 } from 'lucide-react';
 
 // --- DATA ---
@@ -117,20 +118,31 @@ const PROJECTS = [
 const SERVICES = [
   {
     title: 'Frontend Engineering',
-    desc: 'Building responsive, high-performance web applications with React.js, Tailwind, and interactive 3D elements for a premium user experience.',
+    desc: 'Building responsive, high-performance web applications using React.js, Tailwind CSS, and modern frontend technologies, with a focus on intuitive interfaces and engaging user experiences.',
     icon: <Layout size={28} className="text-cyan-400 relative z-10" />
   },
   {
     title: 'Backend Architecture',
-    desc: 'Designing robust RESTful APIs and secure database management systems using Node.js, Express, PostgreSQL, and MongoDB.',
+    desc: 'Developing scalable RESTful APIs, secure server-side applications, and efficient database systems using Node.js, Express.js, PostgreSQL, and MongoDB.',
     icon: <Server size={28} className="text-violet-400 relative z-10" />
   },
   {
-    title: 'Full-Stack Integration',
-    desc: 'Connecting intuitive interfaces with powerful backends to deliver end-to-end, scalable digital solutions for businesses and startups.',
+    title: 'Full-Stack Development',
+    desc: 'Integrating frontend interfaces, backend services, APIs, and databases to build complete, scalable digital products for businesses and startups.',
     icon: <Layers size={28} className="text-emerald-400 relative z-10" />
+  },
+  {
+    title: 'Machine Learning & Deep Learning',
+    desc: 'Developing data-driven models using machine learning algorithms, artificial neural networks, and deep learning architectures to explore patterns, make predictions, and solve real-world problems.',
+    icon: <BrainCircuit size={28} className="text-orange-400 relative z-10" />
+  },
+  {
+    title: 'AI & Natural Language Processing',
+    desc: 'Exploring intelligent applications powered by NLP, large language models, and AI technologies, including text processing, intelligent assistants, and AI-driven automation.',
+    icon: <Bot size={28} className="text-pink-400 relative z-10" />
   }
 ];
+
 
 const TESTIMONIALS = [
   {
