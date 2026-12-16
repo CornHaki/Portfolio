@@ -181,6 +181,21 @@ const ARSENAL_SKILLS = [
     skills: ['Docker', 'AWS', 'Linux', 'CI/CD', 'Microservices']
   },
   {
+  category: 'AI & Machine Learning',
+  icon: <BrainCircuit size={24} />,
+  color: 'text-orange-400',
+  bg: 'bg-orange-500/20',
+  skills: [
+    'Machine Learning',
+    'Deep Learning',
+    'Artificial Neural Networks',
+    'TensorFlow',
+    'Keras',
+    'NLP',
+    'LangChain'
+  ]
+},
+  {
     category: 'Core & Tools',
     icon: <Terminal size={24} />,
     color: 'text-amber-400',
