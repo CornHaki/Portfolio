@@ -84,6 +84,33 @@ const PROJECTS = [
     link: 'https://subscriptionsync.vercel.app/',
     github: 'https://github.com/CornHaki/subsync',
     image: '/subsync.webp'
+  },
+  {
+    title: 'Credit Score Classification',
+    category: 'Deep Learning',
+    desc: 'A multi-class credit score classification system powered by an Artificial Neural Network (ANN). Implements data preprocessing, categorical feature encoding, feature scaling, and a TensorFlow/Keras deep learning model to classify customers into Poor, Standard, and Good credit score categories.',
+    tech: ['Python', 'TensorFlow', 'Keras', 'Scikit-learn', 'Pandas', 'NumPy'],
+    link: '',
+    github: 'https://github.com/CornHaki/credit-score-classification-ann',
+    image: '/credit-score.webp'
+  },
+  {
+    title: 'Employee Attrition Prediction',
+    category: 'AI & Predictive Analytics',
+    desc: 'A machine learning project focused on predicting employee attrition using an Artificial Neural Network. Explores employee-related data to identify patterns associated with workforce turnover and support data-driven employee retention analysis.',
+    tech: ['Python', 'ANN', 'Machine Learning', 'Data Analysis'],
+    link: '',
+    github: 'https://github.com/CornHaki/Employee-Attrition-Prediction-ANN',
+    image: '/employee-attrition.webp'
+  },
+  {
+    title: 'Myocardial Infarction Detection',
+    category: 'Healthcare AI',
+    desc: 'A healthcare-focused machine learning project exploring automated myocardial infarction detection. Applies computational techniques to support the analysis and classification of cardiac-related data for potential heart attack detection.',
+    tech: ['Python', 'Machine Learning', 'Deep Learning', 'Healthcare AI'],
+    link: '',
+    github: 'https://github.com/CornHaki/myocardial-infarction-detection',
+    image: '/myocardial-infarction.webp'
   }
 ];
 
