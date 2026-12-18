@@ -32,7 +32,7 @@ const EXPERIENCE = [
     ]
   },
   {
-    role: 'Web Developer Intern',
+    role: 'Web  Intern',
     company: 'CodSoft',
     period: '11/2024 – 12/2024',
     location: 'Guwahati, IN',
@@ -929,12 +929,10 @@ export default function App() {
             <div className={`text-xl sm:text-2xl md:text-3xl font-mono text-cyan-400 mb-10 h-10 flex justify-center items-center transform transition-all duration-1000 cubic-bezier-out delay-[950ms] ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
               <span className="text-white/30 mr-3">&gt;</span>
               <TypewriterEffect words={[
-                "Full Stack Developer",
                 "AI/ML Engineer",
+                "Deep Learning & NLP",
+                "Full Stack Developer",
                 "Software Engineer",
-                "UI/UX Designer",
-                "Flutter Developer",
-                "Open Source Contributor"
               ]} />
             </div>
 
