@@ -164,43 +164,35 @@ const ARSENAL_SKILLS = [
     icon: <Layout size={24} />,
     color: 'text-cyan-400',
     bg: 'bg-cyan-500/20',
-    skills: ['React.js', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Three.js', 'Figma']
+    skills: ['React.js', 'JavaScript', 'Tailwind CSS', 'Three.js', 'Vite']
   },
   {
     category: 'Backend & Data',
     icon: <Database size={24} />,
     color: 'text-violet-400',
     bg: 'bg-violet-500/20',
-    skills: ['Node.js', 'Express.js', 'Python', 'PostgreSQL', 'MongoDB', 'REST APIs']
+    skills: ['Python', 'Flask / FastAPI', 'Node.js', 'Firebase', 'SQL']
   },
   {
     category: 'Cloud & Systems',
     icon: <Cloud size={24} />,
     color: 'text-emerald-400',
     bg: 'bg-emerald-500/20',
-    skills: ['Docker', 'AWS', 'Linux', 'CI/CD', 'Microservices']
+    skills: ['Docker', 'Linux', 'Vercel', 'REST APIs', 'CI/CD']
   },
   {
-  category: 'AI & Machine Learning',
-  icon: <BrainCircuit size={24} />,
-  color: 'text-orange-400',
-  bg: 'bg-orange-500/20',
-  skills: [
-    'Machine Learning',
-    'Deep Learning',
-    'Artificial Neural Networks',
-    'TensorFlow',
-    'Keras',
-    'NLP',
-    'LangChain'
-  ]
-},
+    category: 'AI & Machine Learning',
+    icon: <BrainCircuit size={24} />,
+    color: 'text-orange-400',
+    bg: 'bg-orange-500/20',
+    skills: ['PyTorch', 'TensorFlow / Keras', 'scikit-learn', 'NLP', 'LangChain']
+  },
   {
     category: 'Core & Tools',
     icon: <Terminal size={24} />,
     color: 'text-amber-400',
     bg: 'bg-amber-500/20',
-    skills: ['C++', 'Java', 'Git/GitHub', 'VS Code', 'Windsurf']
+    skills: ['C++', 'Java', 'GitHub', 'VS Code', 'Figma']
   }
 ];
 
@@ -938,10 +930,10 @@ export default function App() {
               <span className="text-white/30 mr-3">&gt;</span>
               <TypewriterEffect words={[
                 "Full Stack Developer",
+                "AI/ML Engineer",
                 "Software Engineer",
-                "Systems Architecture",
-                "Web Designer",
-                "Creative Problem Solver",
+                "UI/UX Designer",
+                "Flutter Developer",
                 "Open Source Contributor"
               ]} />
             </div>
