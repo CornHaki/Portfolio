@@ -51,15 +51,6 @@ const EDUCATION = [
 
 const PROJECTS = [
   {
-    title: 'Raimona Cargo',
-    category: 'Full-Stack Platform',
-    desc: 'A premium logistics application featuring a glassmorphic client portal, automated PDF invoicing, and real-time backend processing via Firebase and Resend.',
-    tech: ['React', 'Tailwind', 'Node.js', 'Firebase', 'Resend'],
-    link: 'https://www.raimonacargo.in',
-    github: 'https://github.com/CornHaki/transport-frontend',
-    image: '/raimona.webp'
-  },
-  {
     title: 'NeuroMemory',
     category: 'AI Engineering',
     desc: 'An intelligent memory layer solving LLM amnesia. Uses LangChain and local vector embeddings for blazing-fast, infinite context retrieval in 1,000+ turn conversations.',
@@ -67,6 +58,33 @@ const PROJECTS = [
     link: '', 
     github: 'https://github.com/CornHaki/NeuroHack',
     image: '/Neurahack.webp'
+  },
+  {
+    title: 'Customer Churn Prediction',
+    category: 'Machine Learning & Predictive Analytics',
+    desc: 'An artificial neural network that predicts bank customer churn using categorical encoding, feature scaling, and deep learning. Achieved a reported 86.1% test accuracy on 2,000 held-out customer records.',
+    tech: ['Python', 'TensorFlow', 'Keras', 'scikit-learn', 'Pandas', 'NumPy'],
+    link: '',
+    github: 'https://github.com/CornHaki/Customer-Churn-Prediction-ANN',
+    image: '/customer-churn.webp'
+  },
+  {
+    title: 'Myocardial Infarction Detection',
+    category: 'Healthcare AI',
+    desc: 'A healthcare-focused machine learning project exploring automated myocardial infarction detection. Applies computational techniques to support the analysis and classification of cardiac-related data for potential heart attack detection.',
+    tech: ['Python', 'Machine Learning', 'Deep Learning', 'Healthcare AI'],
+    link: '',
+    github: 'https://github.com/CornHaki/myocardial-infarction-detection',
+    image: '/myocardial-infarction.webp'
+  },
+  {
+    title: 'Raimona Cargo',
+    category: 'Full-Stack Platform',
+    desc: 'A premium logistics application featuring a glassmorphic client portal, automated PDF invoicing, and real-time backend processing via Firebase and Resend.',
+    tech: ['React', 'Tailwind', 'Node.js', 'Firebase', 'Resend'],
+    link: 'https://www.raimonacargo.in',
+    github: 'https://github.com/CornHaki/transport-frontend',
+    image: '/raimona.webp'
   },
   {
     title: 'Mono Motor Works',
@@ -103,15 +121,6 @@ const PROJECTS = [
     link: '',
     github: 'https://github.com/CornHaki/Employee-Attrition-Prediction-ANN',
     image: '/employee-attrition.webp'
-  },
-  {
-    title: 'Myocardial Infarction Detection',
-    category: 'Healthcare AI',
-    desc: 'A healthcare-focused machine learning project exploring automated myocardial infarction detection. Applies computational techniques to support the analysis and classification of cardiac-related data for potential heart attack detection.',
-    tech: ['Python', 'Machine Learning', 'Deep Learning', 'Healthcare AI'],
-    link: '',
-    github: 'https://github.com/CornHaki/myocardial-infarction-detection',
-    image: '/myocardial-infarction.webp'
   }
 ];
 
