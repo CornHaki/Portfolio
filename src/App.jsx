@@ -909,56 +909,51 @@ export default function App() {
       <div className="relative z-10 pt-32 flex flex-col items-center">
         
         {/* --- HERO SECTION --- */}
-        <section id="home" className="relative min-h-[90vh] w-full flex items-center justify-center px-6">
-          <div className="max-w-5xl mx-auto text-center w-full transform-gpu parallax-layer hero-content" data-speed="0.4">
-            
-            <div className={`overflow-hidden mb-10 flex justify-center transition-all duration-1000 delay-700 ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
-              <div className="glass-panel inline-flex items-center gap-3 px-5 py-2.5 rounded-full border border-cyan-500/20 text-xs font-bold tracking-[0.2em] uppercase text-cyan-300 shadow-[0_0_15px_rgba(34,211,238,0.1)]  transition-shadow duration-500 cursor-default">
-                <Sparkles size={14} className="animate-pulse" />
-                Engineering Immersive Realities
-              </div>
-            </div>
-            
-            <h1 className="text-6xl sm:text-8xl md:text-[8.5rem] font-black tracking-tighter mb-8 leading-[0.85] overflow-hidden group cursor-default">
-              <div className={`transform transition-all duration-1000 cubic-bezier-out delay-[800ms] group-hover:text-white/90 group-hover:drop-shadow-[0_0_8px_rgba(255,255,255,0.1)] ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-[100%] opacity-0'}`}>
-                DIGITAL
-              </div>
-              <div className={`text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-violet-400 to-cyan-400 bg-[length:200%_auto] text-gradient animate-[gradient_6s_linear_infinite] transform transition-all duration-[1.5s] ease-[cubic-bezier(0.16,1,0.3,1)] delay-[1200ms] pb-4 drop-shadow-[0_0_8px_rgba(34,211,238,0.2)] group-hover:drop-shadow-[0_0_15px_rgba(139,92,246,0.6)] ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-[100%] opacity-0'}`}>
-                ARCHITECT
-              </div>
-            </h1>
-            
-            <div className={`text-xl sm:text-2xl md:text-3xl font-mono text-cyan-400 mb-10 h-10 flex justify-center items-center transform transition-all duration-1000 cubic-bezier-out delay-[950ms] ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
-              <span className="text-white/30 mr-3">&gt;</span>
-              <TypewriterEffect words={[
-                "AI/ML Engineer",
-                "Deep Learning & NLP",
-                "Full Stack Developer",
-                "Software Engineer",
-              ]} />
-            </div>
+        <section id="home" className="relative min-h-[90vh] w-full flex items-center justify-center px-6 py-24">
+  <div className="max-w-5xl mx-auto text-center w-full transform-gpu parallax-layer hero-content" data-speed="0.4">
+    <div className={`mb-8 flex justify-center transition-all duration-1000 delay-700 ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
+      <div className="glass-panel inline-flex items-center gap-3 px-5 py-2.5 rounded-full border border-cyan-500/20 text-xs font-bold tracking-[0.2em] uppercase text-cyan-300">
+        <Sparkles size={14} className="animate-pulse motion-reduce:animate-none" />
+        Physics · Software · Artificial Intelligence
+      </div>
+    </div>
 
-            <p className={`text-lg sm:text-xl md:text-2xl text-white/50 max-w-2xl mx-auto font-light leading-relaxed mb-16 transform transition-all duration-1000 cubic-bezier-out delay-[1000ms] ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
-              Physics graduate building practical <strong className="text-white font-medium hover:text-cyan-300 transition-colors cursor-default">machine learning models, LLM applications</strong> and <strong className="text-white font-medium hover:text-cyan-300 transition-colors cursor-default">user-friendly</strong> web interfaces.
-            </p>
-            
-            {/* HERO BUTTONS: Hidden on Desktop, Visible on Mobile with Fixed z-index */}
-            <div className={`md:hidden relative z-[70] pointer-events-auto flex flex-col sm:flex-row items-center justify-center gap-6 transform transition-all duration-1000 cubic-bezier-out delay-[1100ms] ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
-              <MagneticButton onClick={() => scrollTo('experience')} className="group px-10 py-5 rounded-full bg-white text-black text-sm font-bold tracking-widest uppercase hover:bg-cyan-50 transition-colors shadow-[0_0_30px_rgba(255,255,255,0.15)] hover:shadow-[0_0_40px_rgba(255,255,255,0.3)] active:scale-95">
-                Enter Experience <ArrowRight size={16} className="inline-block ml-2 group-hover:translate-x-1 transition-transform" />
-              </MagneticButton>
-              <div className="flex gap-4">
-                <MagneticButton href="https://github.com/CornHaki" target="_blank" className="p-5 rounded-full glass-panel hover:bg-white/10 hover:border-white/20 transition-all group active:scale-95">
-                  <Github size={20} className="group-hover:scale-110 group-hover:text-cyan-300 transition-all" />
-                </MagneticButton>
-                <MagneticButton href="https://www.linkedin.com/in/dimpal-baishya-a008a1249" target="_blank" className="p-5 rounded-full glass-panel hover:bg-white/10 hover:border-white/20 transition-all group active:scale-95">
-                  <Linkedin size={20} className="group-hover:scale-110 group-hover:text-[#0077b5] transition-all" />
-                </MagneticButton>
-              </div>
-            </div>
-            
-          </div>
-        </section>
+    <h1 className="text-[clamp(2.8rem,9vw,8rem)] font-black tracking-tighter mb-6 leading-[0.95] overflow-hidden">
+      <div className={`transition-all duration-1000 delay-[800ms] ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-full opacity-0'}`}>
+        BUILDING
+      </div>
+      <div className={`text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-violet-400 to-cyan-400 bg-[length:200%_auto] animate-[gradient_6s_linear_infinite] motion-reduce:animate-none transition-all duration-1000 delay-[1000ms] pb-3 ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-full opacity-0'}`}>
+        INTELLIGENCE
+      </div>
+    </h1>
+
+    <div className={`mb-7 transition-all duration-1000 delay-[1100ms] ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
+      <p className="text-2xl sm:text-3xl font-semibold text-white">Dimpal Baishya</p>
+      <p className="mt-2 text-sm sm:text-lg font-mono text-cyan-300">MCA Student · Aspiring AI/ML Engineer</p>
+    </div>
+
+    <p className={`text-base sm:text-xl text-white/65 max-w-2xl mx-auto font-light leading-relaxed mb-10 transition-all duration-1000 delay-[1200ms] ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
+      Physics graduate building practical machine learning models, LLM-powered applications, and modern web experiences. I combine <strong className="text-white font-medium">analytical thinking</strong> with software engineering to solve real-world problems.
+    </p>
+
+    <div className={`relative z-[70] pointer-events-auto flex flex-wrap items-center justify-center gap-4 transition-all duration-1000 delay-[1300ms] ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
+      <MagneticButton onClick={() => scrollTo('projects')} className="group px-7 py-4 rounded-full bg-white text-black text-sm font-bold hover:bg-cyan-50 transition-colors">
+        Explore Projects <ArrowRight size={16} className="inline-block ml-2 group-hover:translate-x-1 transition-transform" />
+      </MagneticButton>
+      <MagneticButton href="/Dimpal_Baishya_Resume.pdf" download className="px-7 py-4 rounded-full glass-panel border border-white/15 text-sm font-semibold hover:bg-white/10 transition-colors">
+        <Download size={16} className="inline-block mr-2" /> Download Résumé
+      </MagneticButton>
+      <div className="flex gap-3">
+        <MagneticButton href="https://github.com/CornHaki" target="_blank" className="p-4 rounded-full glass-panel hover:bg-white/10 transition-colors">
+          <Github size={20} />
+        </MagneticButton>
+        <MagneticButton href="https://www.linkedin.com/in/dimpal-baishya-a008a1249" target="_blank" className="p-4 rounded-full glass-panel hover:bg-white/10 transition-colors">
+          <Linkedin size={20} />
+        </MagneticButton>
+      </div>
+    </div>
+  </div>
+</section>
 
         {/* --- ABOUT --- */}
         <section id="about" className="py-32 px-6 w-full max-w-7xl relative z-10">
