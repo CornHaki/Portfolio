@@ -160,39 +160,32 @@ const TESTIMONIALS = [
 // Interactive Bento Grid Skill Categories
 const ARSENAL_SKILLS = [
   {
-    category: 'Frontend & UI',
+    category: 'AI & Machine Learning',
+    icon: <BrainCircuit size={24} />,
+    color: 'text-orange-400',
+    bg: 'bg-orange-500/20',
+    skills: ['PyTorch', 'TensorFlow / Keras', 'scikit-learn', 'Pandas', 'NumPy', 'NLP', 'LangChain']
+  },
+  {
+    category: 'Web & Firebase',
     icon: <Layout size={24} />,
     color: 'text-cyan-400',
     bg: 'bg-cyan-500/20',
-    skills: ['React.js', 'JavaScript', 'Tailwind CSS', 'Three.js', 'Vite']
+    skills: ['React.js', 'JavaScript', 'Tailwind CSS', 'Three.js', 'Vite', 'Firebase Authentication']
   },
   {
     category: 'Backend & Data',
     icon: <Database size={24} />,
     color: 'text-violet-400',
     bg: 'bg-violet-500/20',
-    skills: ['Python', 'Flask / FastAPI', 'Node.js', 'Firebase', 'SQL']
-  },
-  {
-    category: 'Cloud & Systems',
-    icon: <Cloud size={24} />,
-    color: 'text-emerald-400',
-    bg: 'bg-emerald-500/20',
-    skills: ['Docker', 'Linux', 'Vercel', 'REST APIs', 'CI/CD']
-  },
-  {
-    category: 'AI & Machine Learning',
-    icon: <BrainCircuit size={24} />,
-    color: 'text-orange-400',
-    bg: 'bg-orange-500/20',
-    skills: ['PyTorch', 'TensorFlow / Keras', 'scikit-learn', 'NLP', 'LangChain']
+    skills: ['Python', 'Flask', 'SQL', 'Firestore']
   },
   {
     category: 'Core & Tools',
     icon: <Terminal size={24} />,
     color: 'text-amber-400',
     bg: 'bg-amber-500/20',
-    skills: ['C++', 'Java', 'GitHub', 'VS Code', 'Figma']
+    skills: ['Data Structures & Algorithms', 'Git / GitHub', 'VS Code', 'Figma']
   }
 ];
 
