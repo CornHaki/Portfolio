@@ -931,15 +931,7 @@ export default function App() {
       <p className="text-2xl sm:text-3xl font-semibold text-white">Dimpal Baishya</p>
       <p className="mt-2 text-sm sm:text-lg font-mono text-cyan-300">MCA Student · Aspiring AI/ML Engineer</p>
     </div>
-    <div className="mt-5 h-10 flex items-center justify-center text-lg sm:text-2xl font-mono text-cyan-400">
-      <span className="text-white/30 mr-3">&gt;</span>
-      <TypewriterEffect words={[
-        'Machine Learning',
-        'Deep Learning',
-        'LLM Applications & NLP',
-        'Frontend Development',
-      ]} />
-    </div>
+    
     <p className={`text-base sm:text-xl text-white/65 max-w-2xl mx-auto font-light leading-relaxed mb-10 transition-all duration-1000 delay-[1200ms] ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
       Physics graduate building practical machine learning models, LLM-powered applications, and modern web experiences. I combine <strong className="text-white font-medium">analytical thinking</strong> with software engineering to solve real-world problems.
     </p>
