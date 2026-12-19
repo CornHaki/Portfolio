@@ -939,7 +939,7 @@ export default function App() {
             </div>
 
             <p className={`text-lg sm:text-xl md:text-2xl text-white/50 max-w-2xl mx-auto font-light leading-relaxed mb-16 transform transition-all duration-1000 cubic-bezier-out delay-[1000ms] ${isLoaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
-              I blend analytical physics principles with modern web technologies to forge <strong className="text-white font-medium hover:text-cyan-300 transition-colors cursor-default">high-performance, cinematic</strong> digital experiences.
+              Physics graduate building practical <strong className="text-white font-medium hover:text-cyan-300 transition-colors cursor-default">machine learning models, LLM applications</strong> and <strong className="text-white font-medium hover:text-cyan-300 transition-colors cursor-default">user-friendly</strong>web interfaces.
             </p>
             
             {/* HERO BUTTONS: Hidden on Desktop, Visible on Mobile with Fixed z-index */}
